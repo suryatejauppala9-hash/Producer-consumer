@@ -1,0 +1,13 @@
+# Compiled binaries
+multithreaded/prod_cons_threads
+multiprocess/prod_cons_processes
+*.exe
+
+# Object files
+*.o
+multithreaded/*.o
+multiprocess/*.o
+
+# Archives
+*.zip
+*.tar.gz
